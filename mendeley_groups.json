@@ -1,0 +1,53 @@
+{
+  "HAS": [
+    "Bouzakaria2014",
+    "Chen2015",
+    "Claeys2013",
+    "Essaili2013",
+    "Garcia2015",
+    "Mok2011",
+    "Seufert2013",
+    "Seufert2014",
+    "Tavakoli2014",
+    "Yeganeh",
+    "Yitong2013"
+  ],
+  "HEVC": [
+    "Hanhart2012",
+    "Ohm2012a",
+    "Pourazad2012"
+  ],
+  "Mobile": [
+    "Buchinger2009",
+    "Buchinger2014",
+    "Casas2013b",
+    "DePessemier2012",
+    "Hummelbrunner2009",
+    "Hummelbrunner2010",
+    "Ickin2012",
+    "Jumisko-Pyykko2008a",
+    "Ketyko2010a",
+    "Knoche2009",
+    "Moorthy2012",
+    "Robitza2010",
+    "Robitza2012"
+  ],
+  "Subjective Tests": [
+    "Buchinger2010b",
+    "Corriveau1999",
+    "DePessemier2012",
+    "Hossfeld2013c",
+    "Janowski2009",
+    "Jumisko-Pyykko2008a",
+    "Kortum2010",
+    "Kulyk2013",
+    "Moorthy2012",
+    "Nezveda2010",
+    "Pinson2014b",
+    "Pitrey2012",
+    "Zielinski2008"
+  ],
+  "User Behavior": [
+    "Johnson2005"
+  ]
+}
